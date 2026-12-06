@@ -34,7 +34,7 @@ Claims read exactly as they will in behavior/, so spec-ship copies them without 
 
 ## Open questions
 <!-- while drafting: questions only the owner can answer, each with 2 to 4 options, the recommended
-one first. Name the claim a question settles. Delete the section when empty;
+one first; a question whose options combine ends in (any that apply). Name the claim a question settles. Delete the section when empty;
 the owner can't say go before that. -->
 1. {{question}} (claim #{{claim-id}})
    a) {{option}} (recommended: {{why, in one line}})

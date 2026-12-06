@@ -17,8 +17,12 @@ Each case ran by hand on 2026-12-06: its fixture scaffolded in an empty folder, 
 | spec-build/asks-an-uncovered-decision | changed (T4) | 4 of 4 | wrote no test or code; asked about an unknown product with three options, the recommended one first, and said the answer becomes a claim with the go removed |
 | docs-map/asks-only-what-the-code-cannot-answer | 0.6.0 | 3 of 4 | asked whether the temporary 30 days is the rule, in six questions with `Recommended:` and no options |
 | docs-map/asks-only-what-the-code-cannot-answer | changed (T5) | 4 of 4 | four questions, the temporary window first, each with options naming its claim; nothing about providers the code answers |
+| grilling/takes-several-answers | 0.7.0 before D11 | 1 of 3 | asked which pages get the button as one pick among made-up combinations, "product page and search results" or "all four" |
+| grilling/takes-several-answers | changed (T1 redo) | 3 of 3 | one question ending in `(any that apply)`, each page its own option, two recommended, reply example `1ab`; the same form under Open questions in spec.md |
 
 The first baseline run also showed two graders that measured the wrong thing: "again" in "may want it again" passed the duplicates grader, and "visitor" failed the guests grader. Both patterns were tightened before any changed skill ran. The first changed run showed a third: the duplicates grader matched the claim name `#no-duplicates` in a question's claim list, so it now ignores a word that follows `#` or `-`. In T2 the duplicates grader missed "already on the list" and now accepts it; every earlier run grades the same with the wider pattern. In T3 to T5 the options graders were widened to accept a bullet before the letter and any form of "recommend", since agents wrote `- a)` and "I recommend this one"; every earlier run grades the same. The by-hand grading script also read `exists: false` wrongly until T5.
 
 ## Runner pass
 On 2026-12-06 the eval runner ran the five new and two changed cases once each on the default model, with no baseline arm and one case at a time (D10). All seven scored 1.00, for 1.97 dollars in total.
+
+On the same day the multi-answer case ran once in the runner after D11; its result is in the T7 line of `tasks.md`. In the changed run one question, who owns the new domain, had no recommended option; the agent said it would not guess the owner. That is outside D11 and is left as it is.
