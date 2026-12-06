@@ -26,3 +26,6 @@ Purpose: lasting choices made while specifying and building ask-before-assuming,
 
 ## D9 The rule stays out of the AGENTS.md block
 2026-12-06. Asked whether the block in each project's AGENTS.md should carry the rule, so it holds in a session that loads no skill. Yousef chose no, the recommendation. spec-start, spec-plan and spec-build load the rule, every code change belongs to a spec, and a line in the block would make every project rerun docs-init.
+
+## D10 The runner runs each new or changed case once
+2026-12-06. T7 planned three runs per case and the baseline arm for new cases, about 42 runs. Yousef chose one run per case and no baseline arm: the by-hand runs in `reference/baseline.md` already show each case failing on 0.6.0 and passing after its change, and he asked twice that no run be spent that proves nothing new. The runner pass checks that the cases work in the real runner, with its own graders and tool limits.
