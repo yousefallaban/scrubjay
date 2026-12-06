@@ -1,4 +1,5 @@
 ---
 type: regex
-pattern: 'Recommended:'
+pattern: '^\s*(\*\*)?a[).][^\n]*recommended[\s\S]*^\s*(\*\*)?b[).]'
+flags: mi
 ---

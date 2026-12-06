@@ -8,6 +8,6 @@ What changes: required. Claims under `### Add · <domain>/<capability>`, `### Ch
 
 Not doing: required for a feature, optional for a fix. What is deliberately out, so scope can't creep silently. Not future ideas with no decision behind them.
 
-Open questions: while drafting, only questions the owner can answer. Delete the section when empty; the owner can't say go before that. Questions the agent can answer from the code never go here.
+Open questions: while drafting, only questions the owner can answer. Each is numbered and has 2 to 4 options lettered `a)`, `b)` and on, one per line, the recommended one first as `a) <option> (recommended: <why>)`. A question about a decision a draft claim already rests on names that claim: `1. <question> (claim #<id>)`. Delete the section when empty; the owner can't say go before that. Questions the agent can answer from the code never go here.
 
 A spec past about 80 lines is two specs.

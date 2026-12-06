@@ -1,7 +1,7 @@
 ---
 id: 2026-11-27-ask-before-assuming
 kind: feature
-status: draft
+status: building
 summary: "A decision about what a user of the product can observe that the request leaves open is asked with a recommended answer, at the start of a spec, while planning, while building and while mapping, instead of being assumed"
 request: "Yousef, on 2026-11-26, from his own use of the pack: when the prompt to spec-start is clear, the grilling asks nothing and the agent assumes many things; grilling should be triggered in any step of the pack where it is needed"
 approved: {by: yousef, via: in session}
