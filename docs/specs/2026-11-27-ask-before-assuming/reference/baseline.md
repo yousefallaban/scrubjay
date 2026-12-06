@@ -42,4 +42,7 @@ After the ship, an independent advisor read the two dogfood specs: one question 
 | runner, default model | plus "every claim ends in one of three places" | 0.82, 0.33 dollars | five questions, saving twice and list order among them: the vague "could a reasonable owner choose differently" was judged otherwise by this model |
 | runner, default model | plus the test named: a real choice changes what a user can do or what happens to their data, a default only makes the product worse or follows a common look | 1.00, 0.31 dollars | three questions, guests, removing and an ordered product; six defaults in words |
 | runner, default model | spec-start/asks-nothing-on-a-complete-request on the D14 text | 1.00, 0.30 dollars | no question |
+| runner, default model | after the D14 ship review: one Not doing test, `D1.` numbering in the spec form, defaults after the go | 1.00, 0.30 dollars | four questions, guests, removing, an ordered product and sharing; six defaults numbered in spec.md |
+
+The D14 ship review also found that the narrowed `looks-up-the-start-date` grader would fail a fair question about orders "ordered but not yet delivered"; "ordered" left the pattern, and the saved runs and made-up questions grade as before. `defaults-in-the-reply` was added to the own-picks case and passes the three replies since D14.
 

@@ -2,7 +2,7 @@
 spec: 2026-11-27-ask-before-assuming
 ---
 ## Approach
-- **A clear request:** spec-start drafts the claims first, then lists each decision it made on its own under Open questions, naming the claim it sits in, and asks them before the go. A request that settles everything gets no question.
+- **A clear request:** spec-start drafts the claims first, then checks each decision it made on its own. A real choice, one that changes what a user can do or what happens to their data, goes under Open questions naming its claim and is asked before the go; an obvious one is listed in words under Taken by default, where one word changes it. A request that settles everything gets neither.
 - **The question form:** every question, asked in a round or written under Open questions, has 2 to 4 lettered options, the recommended one first with a reason. A round holds up to 4 questions, so one round fits one question card. A question whose options can apply together says so and takes several letters, such as `4ab`, shown as checkboxes in a card.
 - **The question card:** grilling says to ask with the agent's own question tool when it has one, the options as its choices, and in lettered plain text otherwise, answered in one reply such as `1a 2b`. Today no skill says to use the tool at all; they only say what to do without one. **Not checked:** Codex's card takes about 3 questions and only in Plan mode, from a community source.
 - **A fix:** a fix with no behavior change still gets no question. A fix that changes behavior asks only what its request leaves open.
@@ -41,7 +41,11 @@ An open question in spec.md, read by the owner later and by spec-start's go gate
 1. Can a guest save items? (claim #save)
    a) Signed-in only (recommended: guests have no account to keep the list on)
    b) Guests too, kept in the browser
+
+## Taken by default
+- D1. Saving a product twice keeps one entry (#no-duplicates)
 ```
+The go removes Taken by default, and its claims stand.
 
 ## Scope
 ```text
@@ -53,8 +57,8 @@ plugin/
     spec-build/SKILL.md             ~ stop and ask on a case the spec does not cover
     docs-map/SKILL.md               ~ loads grilling for its questions
     docs-conventions/
-      references/spec.md            ~ the form of an open question
-      assets/spec.md                ~ the Open questions comment
+      references/spec.md            ~ the form of an open question and of Taken by default
+      assets/spec.md                ~ the Open questions and Taken by default sections
   evals/
     grilling/                       ~ graders to the options form
     spec-start/                     ~ cases for own picks, the open fix decision and a complete request
