@@ -10,4 +10,6 @@ Not doing: required for a feature, optional for a fix. What is deliberately out,
 
 Open questions: while drafting, only questions the owner can answer. Each is numbered and has 2 to 4 options lettered `a)`, `b)` and on, one per line, the recommended one first as `a) <option> (recommended: <why>)`. A question whose options can apply together ends in `(any that apply)`, puts every recommended option first and is answered with several letters. A question about a decision a draft claim already rests on names that claim: `1. <question> (claim #<id>)`. Delete the section when empty; the owner can't say go before that. Questions the agent can answer from the code never go here.
 
+Taken by default: while drafting, the decisions the request left open that have only one sensible answer, one line each in words with its claim, `- <the claim in words> (#<id>)`. The go removes the section; its claims stand.
+
 A spec past about 80 lines is two specs.

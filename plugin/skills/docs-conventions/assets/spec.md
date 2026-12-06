@@ -39,3 +39,8 @@ the owner can't say go before that. -->
 1. {{question}} (claim #{{claim-id}})
    a) {{option}} (recommended: {{why, in one line}})
    b) {{option}}
+
+## Taken by default
+<!-- while drafting: each decision the request left open with only one sensible
+answer, in words with its claim. The go removes this section. -->
+- {{the claim in words}} (#{{claim-id}})
