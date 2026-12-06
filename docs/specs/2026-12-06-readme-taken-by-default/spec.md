@@ -1,7 +1,7 @@
 ---
 id: 2026-12-06-readme-taken-by-default
 kind: fix
-status: building
+status: shipped
 summary: "The pack README says spec-start asks only the real choices a request leaves open and lists the rest under Taken by default"
 request: "Yousef, on 2026-12-06, after the 0.7.0 canon sync showed that the pack README still described spec-start before D14: Yes, open it"
 ---
