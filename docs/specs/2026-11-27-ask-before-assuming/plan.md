@@ -57,7 +57,7 @@ plugin/
       assets/spec.md                ~ the Open questions comment
   evals/
     grilling/                       ~ graders to the options form
-    spec-start/                     ~ cases for own picks and the open fix decision
+    spec-start/                     ~ cases for own picks, the open fix decision and a complete request
     spec-plan/                      ~ case for a decision returned to the spec
     spec-build/                     ~ case for an uncovered decision
     docs-map/                       ~ case for asking only what the code cannot answer
