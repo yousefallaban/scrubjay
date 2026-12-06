@@ -7,4 +7,4 @@ spec: 2026-11-27-ask-before-assuming
 - [x] T4 spec-build stops and asks on a case the spec does not cover: case first, spec-build/asks-an-uncovered-decision; then the stop, loading grilling, and a red flag -> spec/build#asks-uncovered-decision
 - [x] T5 docs-map loads grilling for its questions: case first, docs-map/asks-only-what-the-code-cannot-answer; then step 6 and the description -> docs/map#questions-follow-grilling
 - [ ] T6 Version 0.7.0, both READMEs, a by-hand clear request on scrubjay-example with Claude Code and Codex -> check: both manifests agree at 0.7.0, `sh checks/run.sh` exits 0, and dogfood.md has a row per agent
-- [ ] T7 Run the five new and two changed cases once each in the eval runner on the default model, with no baseline arm, one case at a time -> check: every case passes
+- [x] T7 Run the five new and two changed cases once each in the eval runner on the default model, with no baseline arm, one case at a time -> check: every case passes

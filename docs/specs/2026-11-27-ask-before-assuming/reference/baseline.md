@@ -19,3 +19,6 @@ Each case ran by hand on 2026-12-06: its fixture scaffolded in an empty folder, 
 | docs-map/asks-only-what-the-code-cannot-answer | changed (T5) | 4 of 4 | four questions, the temporary window first, each with options naming its claim; nothing about providers the code answers |
 
 The first baseline run also showed two graders that measured the wrong thing: "again" in "may want it again" passed the duplicates grader, and "visitor" failed the guests grader. Both patterns were tightened before any changed skill ran. The first changed run showed a third: the duplicates grader matched the claim name `#no-duplicates` in a question's claim list, so it now ignores a word that follows `#` or `-`. In T2 the duplicates grader missed "already on the list" and now accepts it; every earlier run grades the same with the wider pattern. In T3 to T5 the options graders were widened to accept a bullet before the letter and any form of "recommend", since agents wrote `- a)` and "I recommend this one"; every earlier run grades the same. The by-hand grading script also read `exists: false` wrongly until T5.
+
+## Runner pass
+On 2026-12-06 the eval runner ran the five new and two changed cases once each on the default model, with no baseline arm and one case at a time (D10). All seven scored 1.00, for 1.97 dollars in total.
