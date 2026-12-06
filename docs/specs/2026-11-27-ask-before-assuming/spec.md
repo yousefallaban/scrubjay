@@ -1,8 +1,7 @@
 ---
 id: 2026-11-27-ask-before-assuming
 kind: feature
-status: shipped
-approved: {by: yousef, via: in session}
+status: building
 summary: "A decision about what a user of the product can observe that the request leaves open is asked with a recommended answer, at the start of a spec, while planning, while building and while mapping, instead of being assumed"
 request: "Yousef, on 2026-11-26, from his own use of the pack: when the prompt to spec-start is clear, the grilling asks nothing and the agent assumes many things; grilling should be triggered in any step of the pack where it is needed"
 ---
@@ -14,8 +13,8 @@ A request that reads as complete still leaves decisions open: who may do the thi
 ## What changes
 
 ### Add · practice/grilling
-- A decision about what a user of the product can observe, that the request does not state and that the docs and the code do not answer, is put to the owner as a question with a recommended answer, and a claim that rests on the agent's own pick for it stays under Open questions until the owner answers {#asks-what-it-would-assume}
-  e.g. "customers can save items to a wishlist" says nothing about guests -> the drafted claim `#save` is followed by the open question `1. Can a guest save items? a) Signed-in only (recommended: guests have no account to keep the list on) b) Guests too, kept in the browser`, and the go waits for the answer
+- A decision about what a user of the product can observe, that the request does not state and that the docs and the code do not answer, is put to the owner as a question with a recommended answer when a reasonable owner could choose differently, and the claim that rests on it stays under Open questions until the owner answers; a decision with only one sensible answer is written as a claim and named as taken by default {#asks-what-it-would-assume}
+  e.g. "customers can save items to a wishlist" says nothing about guests -> the drafted claim `#save` is followed by the open question `1. Can a guest save items? a) Signed-in only (recommended: guests have no account to keep the list on) b) Guests too, kept in the browser`, and the go waits for the answer; saving the same product twice keeps one entry -> `#no-duplicates` is written and named as taken by default, with no question
 
 ### Change · practice/grilling
 - Questions come in numbered rounds of up to 4, and every question, asked in a round or written under Open questions, is answerable now and has 2 to 4 options with the recommended one first and one line on why; a question where several options can apply says so, puts every recommended option first, and takes more than one letter {#rounds}
@@ -23,9 +22,9 @@ A request that reads as complete still leaves decisions open: who may do the thi
   e.g. `3. Saving the same product twice? a) One entry (recommended: a wishlist is a set, not a cart) b) Keep a count` -> the owner replies `3a`; an agent with a question tool shows the same question with its options to pick; a question left for an owner who is not in the session stands under Open questions in the same form; `4. Where does the save button show? (any that apply) a) Product page (recommended: where customers decide) b) Search results (recommended: saves a click) c) Category page` -> the owner replies `4ab`, and a question tool shows checkboxes
 
 ### Change · spec/start
-- spec-start settles why and what by grilling: it drafts the claims, puts each decision a drafted claim makes that the request leaves open under Open questions naming that claim, and asks them before the go {#grills}
+- spec-start settles why and what by grilling: it drafts the claims, puts each real choice a drafted claim makes that the request leaves open under Open questions naming that claim, asks them before the go, and names the claims it took by default when it asks for the go {#grills}
   was: spec-start settles why and what by grilling, and grilling ends when nothing is left that only the owner can answer
-  e.g. "customers can save items to a wishlist" -> four drafted claims and three open questions naming `#save`, `#no-duplicates` and `#deleted-product`, asked in one round, although the sentence reads as complete; a request that states all three -> Open questions stays empty and the go is asked
+  e.g. "customers can save items to a wishlist" -> four drafted claims and two open questions naming `#save` and `#deleted-product`, asked in one round although the sentence reads as complete, and `#no-duplicates` named as taken by default; a request that states all three -> Open questions stays empty and the go is asked
 - For a fix, spec-start writes the spec in one pass and asks only the decisions about what a user can observe that the request leaves open {#fast-path}
   was: For a fix, spec-start writes the spec in one pass and grills only on what is ambiguous
   e.g. `spec-start partial refunds are one cent off` -> a fix spec in a few minutes with no question, "No behavior change" and `restores: returns/submit-return#partial-refund`; `spec-start show the return deadline on the order page` -> one question first, `1. Counted from? a) The delivery date (recommended: the customer can only return what has arrived) b) The order date`
