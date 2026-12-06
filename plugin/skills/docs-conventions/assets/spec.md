@@ -43,4 +43,4 @@ the owner can't say go before that. -->
 ## Taken by default
 <!-- while drafting: each decision the request left open with only one sensible
 answer, in words with its claim. The go removes this section. -->
-- {{the claim in words}} (#{{claim-id}})
+- D1. {{the claim in words}} (#{{claim-id}})
