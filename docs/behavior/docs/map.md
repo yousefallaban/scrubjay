@@ -13,3 +13,5 @@ capability: docs/map
   e.g. the owner corrects a claim -> the corrected text is what gets written
 - docs-map reads old Spec Kit, OpenSpec or Kiro specs for the domain as input and never edits them {#reads-old-specs}
   e.g. `openspec/specs/returns/` exists -> its rules show up as draft claims for the owner to confirm
+- The questions under docs-map's drafts follow the grilling rules: what the code answers is looked up, and each question left is one only the owner can answer, with a recommended answer {#questions-follow-grilling}
+  e.g. the code accepts returns for 30 days beside a comment that says "temporary" -> `1. Is 30 days the rule? a) Yes (recommended: it is what customers get today) b) No, a placeholder`, and no question about which payment provider the returns use

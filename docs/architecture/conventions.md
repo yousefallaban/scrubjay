@@ -8,7 +8,7 @@ area: conventions
 - Pull request titles here are `<type>(<purpose>): <description>`. These repository conventions override the generic skill defaults; the shipped skills are unchanged.
 - Agreed future work goes into a spec. This repository has no separate roadmap or backlog document; the initial roadmap remains recoverable in Git history.
 - A skill's frontmatter holds `name`, equal to its folder, and `description`, which carries the trigger; a practice adds `user-invocable: false`: the description is all an agent sees before loading, so it names the phrasings that must trigger it, such as "I'm back, where were we".
-- A skill's body is Process, Verification, then Rationalizations and red flags only in spec-start, spec-build, spec-ship and grilling, then Fallbacks: what to do without a question tool, sub-agents or a shell.
+- A skill's body is Process, Verification, then Rationalizations and red flags only in spec-start, spec-plan, spec-build, spec-ship and grilling, then Fallbacks: what to do without a question tool, sub-agents or a shell.
 - A command skill never names a template path; it loads docs-conventions and writes from the template for that file: `assets/` is reached through one skill only.
 - The product name appears only in the manifests and README files: `checks/check.py` fails on it anywhere else under `plugin/`.
 - A template slot in frontmatter is quoted, `id: "{{slug}}"`, and the quotes go when the slot is filled: templates stay valid YAML.
