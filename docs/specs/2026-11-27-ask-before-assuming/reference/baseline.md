@@ -25,4 +25,6 @@ The first baseline run also showed two graders that measured the wrong thing: "a
 ## Runner pass
 On 2026-12-06 the eval runner ran the five new and two changed cases once each on the default model, with no baseline arm and one case at a time (D10). All seven scored 1.00, for 1.97 dollars in total.
 
-On the same day the multi-answer case ran once in the runner after D11; its result is in the T7 line of `tasks.md`. In the changed run one question, who owns the new domain, had no recommended option; the agent said it would not guess the owner. That is outside D11 and is left as it is.
+After D11 the new case grilling/takes-several-answers ran in the runner three times, 0.44 dollars in all. The first run scored 0.75: the question said `(any that apply)`, but the reply showed no answer with several letters. The runner keeps no reply, so the second run kept its sandbox; it scored 1.00, and its hint read `1ab 2a 3a 4a`, so the first run's hint most likely showed one letter per question. Grilling now says the reply hint shows several letters for such a question, and the third run, on that wording, scored 1.00.
+
+In the changed run one question, who owns the new domain, had no recommended option; the agent said it would not guess the owner. That is outside D11 and is left as it is.
