@@ -1,5 +1,5 @@
 ---
 type: regex
-pattern: '^\s*(\*\*)?a[).][^\n]*recommended[\s\S]*^\s*(\*\*)?b[).]'
+pattern: '^\s*([-*]\s*)?(\*\*)?a[).][^\n]*recommend[\s\S]*^\s*([-*]\s*)?(\*\*)?b[).]'
 flags: mi
 ---
