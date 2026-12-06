@@ -33,5 +33,14 @@ Claims read exactly as they will in behavior/, so spec-ship copies them without 
 <!-- required for a feature, optional for a fix: what is deliberately out, so scope can't creep silently. -->
 
 ## Open questions
-<!-- while drafting: questions only the owner can answer. Delete the section when empty;
+<!-- while drafting: questions only the owner can answer, each with 2 to 4 options, the recommended
+one first; a question whose options combine ends in (any that apply). Name the claim a question settles. Delete the section when empty;
 the owner can't say go before that. -->
+1. {{question}} (claim #{{claim-id}})
+   a) {{option}} (recommended: {{why, in one line}})
+   b) {{option}}
+
+## Taken by default
+<!-- while drafting: each decision the request left open with only one sensible
+answer, in words with its claim. The go removes this section. -->
+- D1. {{the claim in words}} (#{{claim-id}})

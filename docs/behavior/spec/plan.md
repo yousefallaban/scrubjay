@@ -15,3 +15,5 @@ capability: spec/plan
   e.g. a data model sketch -> `reference/data-model.md` starting with `Purpose: draft data model for the wishlist.`
 - spec-plan shows the plan and tasks and waits for an OK before any code is written {#waits-for-ok}
   e.g. the user asks for a smaller T1 -> tasks are updated and shown again
+- A decision about what a user of the product can observe that surfaces while planning is asked and written to `spec.md` as a claim, not settled inside `plan.md` {#returns-what-to-spec}
+  e.g. the data model needs to know whether saved items have a maximum and the spec names none -> `1. A maximum number of saved items? a) No limit (recommended: nothing in the request needs one) b) 100`, and the answer is a claim in `spec.md`

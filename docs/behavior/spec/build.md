@@ -45,3 +45,5 @@ capability: spec/build
   e.g. the Scope lists `src/wishlist/` and T2 needs `src/wishlist/keys.ts` -> the file is written, and plan.md is unchanged
 - A fix whose build would add or alter a contract or a dependency between modules is planned first, and no code is written before the owner's OK {#fix-with-design-gets-plan}
   e.g. `spec-start move the price lookup into a pricing module` as a fix -> `plan.md` with Contracts is shown, and no code is written before the OK; a typo fix -> one pass and no plan
+- When a task meets a decision about what a user of the product can observe that `spec.md` does not cover, spec-build stops and asks it with a recommended answer before writing the code that depends on it, and the answer becomes a claim {#asks-uncovered-decision}
+  e.g. T2 builds the saved list and the spec is silent on a product deleted from the catalog -> "The spec does not say what a saved item shows once its product is deleted." with `a) It stays, marked unavailable (recommended: the customer sees why it changed) b) It disappears`, and no code for that case exists before the answer
