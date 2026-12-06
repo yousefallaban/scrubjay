@@ -29,3 +29,6 @@ Purpose: lasting choices made while specifying and building ask-before-assuming,
 
 ## D10 The runner runs each new or changed case once
 2026-12-06. T7 planned three runs per case and the baseline arm for new cases, about 42 runs. Yousef chose one run per case and no baseline arm: the by-hand runs in `reference/baseline.md` already show each case failing on 0.6.0 and passing after its change, and he asked twice that no run be spent that proves nothing new. The runner pass checks that the cases work in the real runner, with its own graders and tool limits.
+
+## D11 A question can take more than one answer
+2026-12-06, after T1 to T7 were built. Yousef asked whether a question whose options can apply together is handled as checkboxes rather than one pick. It was not: every question took one letter. He chose to add it to 0.7.0, the recommendation, so the question form changes once, in this release, rather than again in a later one. No real run had shown the failure yet; he decided it on the form alone. The question says that several apply, every recommended option comes first, the reply takes several letters such as `4ab`, and a question tool shows the options as a multi-select where it has one.

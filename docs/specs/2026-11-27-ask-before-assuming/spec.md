@@ -4,7 +4,6 @@ kind: feature
 status: building
 summary: "A decision about what a user of the product can observe that the request leaves open is asked with a recommended answer, at the start of a spec, while planning, while building and while mapping, instead of being assumed"
 request: "Yousef, on 2026-11-26, from his own use of the pack: when the prompt to spec-start is clear, the grilling asks nothing and the agent assumes many things; grilling should be triggered in any step of the pack where it is needed"
-approved: {by: yousef, via: in session}
 ---
 # Ask what the agent would assume
 
@@ -18,9 +17,9 @@ A request that reads as complete still leaves decisions open: who may do the thi
   e.g. "customers can save items to a wishlist" says nothing about guests -> the drafted claim `#save` is followed by the open question `1. Can a guest save items? a) Signed-in only (recommended: guests have no account to keep the list on) b) Guests too, kept in the browser`, and the go waits for the answer
 
 ### Change · practice/grilling
-- Questions come in numbered rounds of up to 4, and every question, asked in a round or written under Open questions, is answerable now and has 2 to 4 options with the recommended one first and one line on why {#rounds}
+- Questions come in numbered rounds of up to 4, and every question, asked in a round or written under Open questions, is answerable now and has 2 to 4 options with the recommended one first and one line on why; a question where several options can apply says so, puts every recommended option first, and takes more than one letter {#rounds}
   was: Questions come in numbered rounds, every question answerable now, each with a recommended answer
-  e.g. `3. Saving the same product twice? a) One entry (recommended: a wishlist is a set, not a cart) b) Keep a count` -> the owner replies `3a`; an agent with a question tool shows the same question with its options to pick; a question left for an owner who is not in the session stands under Open questions in the same form
+  e.g. `3. Saving the same product twice? a) One entry (recommended: a wishlist is a set, not a cart) b) Keep a count` -> the owner replies `3a`; an agent with a question tool shows the same question with its options to pick; a question left for an owner who is not in the session stands under Open questions in the same form; `4. Where does the save button show? (any that apply) a) Product page (recommended: where customers decide) b) Search results (recommended: saves a click) c) Category page` -> the owner replies `4ab`, and a question tool shows checkboxes
 
 ### Change · spec/start
 - spec-start settles why and what by grilling: it drafts the claims, puts each decision a drafted claim makes that the request leaves open under Open questions naming that claim, and asks them before the go {#grills}
