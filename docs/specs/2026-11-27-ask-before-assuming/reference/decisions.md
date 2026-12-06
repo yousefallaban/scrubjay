@@ -1,0 +1,28 @@
+Purpose: lasting choices made while specifying and building ask-before-assuming, appended as they are made, never edited.
+
+## D1 The line is what a user of the product can observe
+2026-11-27. Asked: where does the rule stop? Yousef took the recommendation. A decision about what a user of the product can observe is asked when the request, the docs and the code leave it open. How the product is built stays the agent's choice, guided by `architecture/` and the project's own rule files. spec-plan's grilling on a real choice of approach is unchanged. The line keeps the number of questions down and matches the claim format, which already holds observable behavior only.
+
+## D2 A mid-build answer follows the existing recheck and renewed go
+2026-11-27. An answer to a question asked while building adds a claim, so `spec.md` changes. Two paths were put to Yousef: keep the rules that exist, the task recheck and the removal of `approved` until a new go, or let the owner's answer in the session count as the go for that claim. He kept the existing rules. A go is never inferred, and the cost falls only on a decision the start missed, which is the reason to catch it at the start.
+
+## D3 The rule holds for a fix as well as a feature
+2026-11-27. A fix with claims changes behavior, so a decision its request leaves open is asked. A fix with "No behavior change" has no such decision and stays one pass with no question. The fast path's "grills only on what is ambiguous" is replaced by the same trigger the feature path uses, so there is one definition of what gets asked.
+
+## D4 docs-map loads grilling
+2026-11-27. grilling's description named docs-map as a loader and docs-map never loaded it. Yousef chose to make docs-map load it over dropping it from the description. Its drafts already end in questions with recommended answers, so the change is the lookup rule: what the code answers is not asked.
+
+## D5 The design gets its own spec, built first
+2026-11-27. The one real case Yousef could describe was an agent that began a task without confirming the architecture. A look at a project built with the pack showed the cause: every feature had a plan and his OK, and no plan showed a contract or a dependency, so the OK covered a list of paths. That is a gap in what the plan holds, and D1 leaves how the product is built with the agent. He chose to fix it in a spec of its own, `2026-11-27-plan-shows-design`, built before this one. This spec keeps to what a user of the product can observe. D1 stands for this spec.
+
+## D6 Draft the claims first, and the agent's own picks wait under Open questions
+2026-12-06. Open question 1 asked whether spec-start lists the open decisions before any claim exists, or drafts the claims first and asks about the ones that rest on its own pick. Yousef agreed to the draft. An agent asked for "what is still open" on a clear request finds nothing, which is the failure this spec fixes; writing the claims makes it decide each point, and a point it decided without the request is one it can name. The picks go under Open questions, naming the claim, so the existing rule that no go is asked while Open questions has an entry holds them, and no new mark is added to the claim format. machinist's headless agent lists its guesses in `assumptions.md` for the pull request; this asks the same picks before any code.
+
+## D7 Questions carry options; the agent decides how they look
+2026-12-06. Yousef wanted to answer each question without typing a reply to it. Each question now has 2 to 4 options, the recommended one first with one line on why, and a round holds up to 4 questions, so one round fits the question tools that exist: Claude Code's takes up to 4 questions with 2 to 4 options, and Codex's is available in Plan mode only. The pack defines no look and does not switch the agent into plan mode: Codex lets only the user switch modes, and plan mode is read-only, which would stop grilling from writing each answer as it settles. In plain text the options are lettered, so one reply such as `1a 2b` answers a round.
+
+## D8 Open questions take the same form as asked questions
+2026-12-06. Yousef asked why a question written under Open questions keeps the old form. A question waits there when the owner is not in the session, and the owner who reads it later should answer it the same way as in a round, with one reply such as `1a`. So `#rounds` covers both, and this spec's own open question is written in that form.
+
+## D9 The rule stays out of the AGENTS.md block
+2026-12-06. Asked whether the block in each project's AGENTS.md should carry the rule, so it holds in a session that loads no skill. Yousef chose no, the recommendation. spec-start, spec-plan and spec-build load the rule, every code change belongs to a spec, and a line in the block would make every project rerun docs-init.
